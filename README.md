@@ -2,7 +2,7 @@
 
 Um monitor de error budget para workloads do New Relic, desenvolvido em Go com estrutura similar a um cronjob. A aplicação coleta dados de error budget do New Relic em intervalos configuráveis e salva os dados em um banco de dados através de uma API.
 
-## 📋 Funcionalidades
+## Funcionalidades
 
 - Consulta error budget de workloads no New Relic via GraphQL API
 - Salva dados em banco de dados via API REST
@@ -11,7 +11,7 @@ Um monitor de error budget para workloads do New Relic, desenvolvido em Go com e
 - Graceful shutdown
 - Logging estruturado
 
-## 🏗️ Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 error-budget/
@@ -27,7 +27,7 @@ error-budget/
 └── README.md           # Esta documentação
 ```
 
-## 🚀 Instalação e Configuração
+##  Instalação e Configuração
 
 ### Pré-requisitos
 
@@ -74,7 +74,7 @@ READ_TIMEOUT=10s
 WRITE_TIMEOUT=10s
 ```
 
-## ⚙️ Configuração
+## Configuração
 
 ### Variáveis de Ambiente
 
@@ -99,7 +99,7 @@ O scheduler suporta configuração via intervalo simples ou expressão cron:
 - **Intervalo**: `1m`, `5m`, `1h`, `30s`, etc.
 - **Cron**: `*/5 * * * *` (a cada 5 minutos), `0 */1 * * *` (a cada hora), etc.
 
-## 📊 Estrutura dos Dados
+## Estrutura dos Dados
 
 ### Error Budget Model
 
@@ -130,7 +130,7 @@ O scheduler suporta configuração via intervalo simples ou expressão cron:
 }
 ```
 
-## 🛠️ Desenvolvimento
+## Desenvolvimento
 
 ### Comandos Disponíveis
 
@@ -142,7 +142,7 @@ O scheduler suporta configuração via intervalo simples ou expressão cron:
 4. **Testes**: Adicione em arquivos `*_test.go`
 
 
-## 📝 Logs
+## Logs
 
 A aplicação gera logs estruturados com as seguintes informações:
 
@@ -152,14 +152,14 @@ A aplicação gera logs estruturados com as seguintes informações:
 - Estatísticas de performance
 - Erros detalhados com contexto
 
-## 🚨 Monitoramento
+## Monitoramento
 
 ### Health Check
 
 A aplicação pode ser configurada para expor um endpoint de health check na porta configurada (futuro).
 
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Problemas Comuns
 
